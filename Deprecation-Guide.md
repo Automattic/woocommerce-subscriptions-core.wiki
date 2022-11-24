@@ -1,5 +1,3 @@
-# Deprecation Guide
-
 When breaking changes are made to a filter, action or non-private function in subscriptions-core, we need to continue to support the current behaviour of it while encouraging downstream extensions or themes to use the updated version.
 
 When we mark a function or hook as deprecated, a deprecation notice will display on a site when the function or hook is used. Deprecation warnings/notices do not mean that a store is broken. They serve as a reminder that code will need to be updated.
