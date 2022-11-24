@@ -2,11 +2,6 @@ When breaking changes are made to a filter, action or non-private function in su
 
 When we mark a function or hook as deprecated, a deprecation notice will display on a site when the function or hook is used. Deprecation warnings/notices do not mean that a store is broken. They serve as a reminder that code will need to be updated.
 
--   [Identifying a breaking change](#Identifying-a-breaking-change)
--   [Filters](#filters)
--   [Actions](#actions)
--   [Non-private functions](#non-private-functions)
-
 ## Identifying a breaking change
 
 -   The type of one or more function parameters is changing.
