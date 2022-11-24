@@ -132,3 +132,6 @@ In the example below, we are deprecating a `get_sign_up_fee` method and replacin
     return WC_Subscriptions_Product::get_sign_up_fee( $this );
   }
 ```
+
+## Resources
+- [WooCommerce Core Deprecation Guide](https://github.com/woocommerce/woocommerce/wiki/Deprecation-in-core) 
