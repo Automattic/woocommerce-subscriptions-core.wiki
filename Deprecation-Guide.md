@@ -76,7 +76,7 @@ do_action( 'woocommerce_subscriptions_related_orders_meta_box', $order, $post );
 
 ```php
 if ( has_action( 'woocommerce_subscriptions_related_orders_meta_box' ) ) {
-	// $hook, $version, $replacement
+  // $hook, $version, $replacement
   wcs_deprecated_hook( 'woocommerce_subscriptions_related_orders_meta_box', 'subscriptions-core 5.1.0', 'wcs_related_orders_meta_box' );
 
   /**
