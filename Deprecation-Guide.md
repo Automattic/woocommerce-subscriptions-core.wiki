@@ -29,7 +29,7 @@ $orders_to_display = apply_filters( 'woocommerce_subscriptions_admin_related_ord
 **After**
 
 ```php
-// Wrap the legacy call to apply_filter in a has_filter statement
+// Wrap the legacy call to apply_filter in a has_filter statement to only show a deprecation notice if/when the hook is used.
 if ( has_filter( 'woocommerce_subscriptions_admin_related_orders_to_display' ) ) {
 	// $hook, $version, $replacement
 	wcs_deprecated_hook( 'woocommerce_subscriptions_admin_related_orders_to_display', 'subscriptions-core 5.0.0', 'wcs_admin_subscription_related_orders_to_display' );
