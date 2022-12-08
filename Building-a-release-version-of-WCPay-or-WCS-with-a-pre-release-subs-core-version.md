@@ -3,7 +3,7 @@ When testing a version of subs-core in a close-to-production environment, it is 
 To build a release version of WCPay or WCS with a pre-release version of subs-core:
 
 
-1. In `composer.json` of WCPay or WCS, define the `woocommerce/subscriptions-core` version as `trunk`. The `minimum-stability` configuration option will need to be set to `dev` if it hasn't already.
+1. In `composer.json` of WCPay or WCS, define the `woocommerce/subscriptions-core` version as `trunk` (or `"dev-{branch}"`). The `minimum-stability` configuration option will need to be set to `dev` if it hasn't already.
 
 ```
 // composer.json
