@@ -110,8 +110,8 @@ In the example below, we are deprecating a `get_sign_up_fee` method and replacin
    * @return string
    */
   public function get_sign_up_fee() {
-    $fee = do_some_sign_up_fee_calculation( $this );
-    return $fee;
+	$fee = do_some_sign_up_fee_calculation( $this );
+	return $fee;
   }
 ```
 
@@ -126,10 +126,10 @@ In the example below, we are deprecating a `get_sign_up_fee` method and replacin
    * @return string
    */
   public function get_sign_up_fee() {
-		// $function, $version, $replacement
-		wcs_deprecated_function( __METHOD__, '2.2.0', 'WC_Subscriptions_Product::get_sign_up_fee( $this )' );
+	// $function, $version, $replacement
+	wcs_deprecated_function( __METHOD__, '2.2.0', 'WC_Subscriptions_Product::get_sign_up_fee( $this )' );
 
-    return WC_Subscriptions_Product::get_sign_up_fee( $this );
+	return WC_Subscriptions_Product::get_sign_up_fee( $this );
   }
 ```
 
