@@ -1,6 +1,6 @@
 # Code snippets
 
-When developing, rapidly testing some flows via UI can become a bottleneck for productivity.
+When developing, testing flows via UI can become a bottleneck for productivity.
 
 These handy code snippets can help speed up the process, but they are **not** recommended for accurately testing user flows.
 
