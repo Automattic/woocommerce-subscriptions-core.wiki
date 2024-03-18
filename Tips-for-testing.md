@@ -53,7 +53,7 @@ TRUNCATE TABLE wp_wc_order_addresses;
 TRUNCATE TABLE wp_wc_order_operational_data;
 
 
-DELETE FROM wp_posts WHERE post_type IN ( 'shop_subscription', 'shop_order', 'shop_order_refund', 'shop_order_placehold' );
+DELETE FROM wp_posts WHERE post_type IN ('shop_subscription', 'shop_order', 'shop_order_refund', 'shop_order_placehold');
 DELETE pm
 FROM wp_postmeta pm
 LEFT JOIN wp_posts wp ON wp.ID = pm.post_id
