@@ -53,11 +53,12 @@ TRUNCATE TABLE wp_wc_order_addresses;
 TRUNCATE TABLE wp_wc_order_operational_data;
 
 
-DELETE FROM wp_posts WHERE post_type = 'shop_subscription' OR post_type = 'shop_order';
+DELETE FROM wp_posts WHERE post_type IN ( 'shop_subscription', 'shop_order', 'shop_order_refund', 'shop_order_placehold' );
 DELETE pm
 FROM wp_postmeta pm
 LEFT JOIN wp_posts wp ON wp.ID = pm.post_id
 WHERE wp.ID IS NULL;
 
 DELETE FROM wp_usermeta WHERE meta_key = '_wcs_subscription_ids_cache';
+DELETE from wp_actionscheduler_actions WHERE hook = 'woocommerce_scheduled_subscription_payment';
 ```
